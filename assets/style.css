@@ -35,7 +35,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .lecture-panel label{display:block;padding:.2rem 0;font-size:.9rem}
 .hero{position:relative;color:var(--hero-fg);background:var(--hero-bg);overflow:hidden}
 .hero-image,.hero-shade{position:absolute;inset:0}
-@media(min-width:761px){.hero-image{background:url(bible-hero.png) 50% 54%/cover}}
+@media(min-width:761px){.hero-image{background:url(bible-hero.png) 50% 54%/cover}@supports(background-image:image-set("x" 1x)){.hero-image{background-image:url(bible-hero.webp)}}}
 .hero-shade{background:linear-gradient(90deg,#122b20e6,#162b21c9 35%,#1b2d2247 75%,#182b2114),linear-gradient(#0000 58%,#16271e38)}
 .hero-content{position:relative;max-width:43rem;padding:6rem 1.5rem 5.6rem max(50vw - 36rem,8vw)}
 .eyebrow{display:flex;align-items:center;gap:.6rem;color:var(--muted);font-size:.7rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase}
@@ -49,6 +49,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .button:hover{transform:translateY(-2px)}
 .button-light{background:var(--btn-bg);color:var(--btn-fg)}
 .button-outline{color:var(--band-fg);border:1px solid var(--band-muted)}
+.button-solid{background:var(--link);color:var(--bg)}
+.button-quiet{border:1px solid var(--line);color:var(--text);background:var(--surface)}
+.article-body .button{margin:.25rem .6rem .25rem 0}
 .start-block{max-width:64rem;margin:0 auto;padding:2rem 1.5rem 0}
 .start-card{display:block;padding:1.3rem 1.5rem;background:var(--card1);color:var(--text);text-decoration:none;border-left:4px solid var(--link)}
 .start-card strong{display:block;font:500 1.3rem Georgia,serif}

@@ -1,5 +1,5 @@
 /* Lecture hors ligne : noyau mis en cache à l'installation, puis chaque page lue. VERSION change à chaque construction. */
-var VERSION = 'beree-20261021203519';
+var VERSION = 'beree-20261206120000';
 var CORE = ["a-propos.html", "credits.html", "hors-ligne.html", "index.html", "mentions-legales.html", "parcours/index.html", "pensees.html", "recherche.html", "manifest.webmanifest", "assets/apercu.js", "assets/chapitre.js", "assets/lecture.js", "assets/pensee.js", "assets/plan.js", "assets/recherche-globale.js", "assets/recherche.js", "assets/style.css", "assets/favicon.svg", "assets/pensees.json", "assets/recherche-index.json"];
 
 self.addEventListener('install', function (e) {
